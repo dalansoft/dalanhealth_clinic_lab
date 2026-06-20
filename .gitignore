@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# PPT build artifacts (keep build.js + package.json for reproducibility)
+.pptbuild/node_modules/
+.pptbuild/package-lock.json
+.pptbuild/DALAN_HEALTH_Overview.pptx
+.pptbuild/*.pdf
+
+# Local Claude Code / editor settings
+.claude/
+.vs/
+.vscode/
+*.user
+
+# .NET build output
+bin/
+obj/
+
+# Next.js / Node build output (for future frontend)
+.next/
+out/
+dist/
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS
+Thumbs.db
+.DS_Store
